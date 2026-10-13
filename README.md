@@ -2,9 +2,6 @@
 
 Ferramenta portátil de diagnóstico e assistência técnica para Windows.
 
-Canal oficial de instalação e atualizações assinadas da **Hitori Laboratório**.
-
-
 ## Instalar
 
 Abra a [release mais recente](https://github.com/PeteerPT/Hitori-Laboratory-Releases/releases/latest), descarregue o ZIP de instalação x64, extraia a pasta completa e execute `HitoriLab.exe`.
@@ -26,3 +23,5 @@ A 0.15.1 corrige o reconhecimento de controladores de impressoras, a contagem de
 ## Ferramentas externas
 
 O pacote público inclui a caixa técnica preparada para o Laboratório. As ferramentas externas permanecem sujeitas às licenças dos respetivos fabricantes; confirme os termos aplicáveis antes do uso profissional.
+
+Este repositório distribui binários; o código-fonte permanece privado.
